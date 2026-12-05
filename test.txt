@@ -1,5 +1,3 @@
-new edit
-branch testing 
-modified
-a test file
-new  push
+new edit branch testing modified a test file new push
+learning stash
+
