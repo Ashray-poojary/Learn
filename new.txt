@@ -1,10 +1,5 @@
 new file 
 updated now 
 todays update
-<<<<<<< Updated upstream
 tested
-
-=======
-testing
 learnign stash
->>>>>>> Stashed changes
