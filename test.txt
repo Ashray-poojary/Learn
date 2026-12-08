@@ -4,3 +4,4 @@ learning git status -s
 learning git diff
 learning git undoing using --amend
 Creating a divergence
+learning rebase
