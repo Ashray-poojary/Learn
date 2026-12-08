@@ -2,4 +2,4 @@ new edit branch testing modified a test file new push
 learning stash
 learning git status -s
 learning git diff
-
+learning git undoing using --amend
