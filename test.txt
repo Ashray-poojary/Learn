@@ -1,3 +1,4 @@
 new edit branch testing modified a test file new push
 learning stash
+learning git status -s
 
